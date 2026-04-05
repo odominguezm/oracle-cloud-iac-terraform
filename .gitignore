@@ -10,3 +10,4 @@ keys/
 
 # Variables (Donde están tus OCIDs)
 variables.tf
+.DS_Store
